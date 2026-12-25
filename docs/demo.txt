@@ -1,0 +1,21 @@
+uv run agentscale demo
+Offline replay of recorded episodes. No model is called.
+
+Handoff pipeline, 4 agents, item chain-007 (model llama3.2:latest)
+Start: apples=5, pears=5, plums=9; asked about apples; right answer 1
+  A1 steps 1-2: hands over apples=2, pears=5, plums=18  ok
+  A2 steps 3-4: hands over apples=8, pears=5, plums=36  WRONG (should be apples=5, pears=5, plums=36)
+  A3 steps 5-6: hands over apples=4, pears=2, plums=39  WRONG (should be apples=6, pears=2, plums=39)
+  A4 steps 7-8: hands over apples=-1, pears=2, plums=43  WRONG (should be apples=1, pears=2, plums=43)
+  final answer -1, right answer 1
+
+Accuracy by number of agents (all recorded rows):
+
+| model | family | topology | N=1 | N=2 | N=3 | N=4 | N=8 | items |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| llama3.2:latest | split | single agent | 44% (342 tok) |  |  |  |  | 9 |
+| llama3.2:latest | split | self-consistency vote | 44% (344 tok) | 44% (688 tok) | 44% (1032 tok) |  |  | 9 |
+| llama3.2:latest | split | leader + workers |  | 67% (602 tok) |  | 67% (855 tok) | 89% (1336 tok) | 9 |
+| llama3.2:latest | chain | single agent | 89% (425 tok) |  |  |  |  | 9 |
+| llama3.2:latest | chain | self-consistency vote | 56% (400 tok) | 56% (799 tok) | 63% (1199 tok) |  |  | 9 |
+| llama3.2:latest | chain | handoff pipeline |  | 56% (563 tok) |  | 78% (836 tok) | 25% (1442 tok) | 9 |

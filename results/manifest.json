@@ -1,0 +1,203 @@
+{
+ "test_seed": 2026,
+ "dev_seed": 7,
+ "n_per_family": 20,
+ "plan": {
+  "samples": {
+   "arith": 4,
+   "split": 3,
+   "chain": 3,
+   "tool": 3
+  },
+  "sizes": {
+   "split": [
+    2,
+    4,
+    8
+   ],
+   "chain": [
+    2,
+    4,
+    8
+   ],
+   "tool": [
+    3
+   ]
+  },
+  "debate": {
+   "arith": [
+    2,
+    4
+   ]
+  },
+  "review_stages": {
+   "arith": 2
+  }
+ },
+ "items": {
+  "split": [
+   {
+    "id": "split-000",
+    "answer": 67
+   },
+   {
+    "id": "split-001",
+    "answer": 48
+   },
+   {
+    "id": "split-002",
+    "answer": 44
+   },
+   {
+    "id": "split-003",
+    "answer": 37
+   },
+   {
+    "id": "split-004",
+    "answer": 75
+   },
+   {
+    "id": "split-005",
+    "answer": 57
+   },
+   {
+    "id": "split-006",
+    "answer": 53
+   },
+   {
+    "id": "split-007",
+    "answer": 50
+   },
+   {
+    "id": "split-008",
+    "answer": 72
+   },
+   {
+    "id": "split-009",
+    "answer": 69
+   },
+   {
+    "id": "split-010",
+    "answer": 72
+   },
+   {
+    "id": "split-011",
+    "answer": 54
+   },
+   {
+    "id": "split-012",
+    "answer": 41
+   },
+   {
+    "id": "split-013",
+    "answer": 49
+   },
+   {
+    "id": "split-014",
+    "answer": 73
+   },
+   {
+    "id": "split-015",
+    "answer": 63
+   },
+   {
+    "id": "split-016",
+    "answer": 45
+   },
+   {
+    "id": "split-017",
+    "answer": 46
+   },
+   {
+    "id": "split-018",
+    "answer": 50
+   },
+   {
+    "id": "split-019",
+    "answer": 69
+   }
+  ],
+  "chain": [
+   {
+    "id": "chain-000",
+    "answer": 5
+   },
+   {
+    "id": "chain-001",
+    "answer": 9
+   },
+   {
+    "id": "chain-002",
+    "answer": 34
+   },
+   {
+    "id": "chain-003",
+    "answer": 4
+   },
+   {
+    "id": "chain-004",
+    "answer": 9
+   },
+   {
+    "id": "chain-005",
+    "answer": 16
+   },
+   {
+    "id": "chain-006",
+    "answer": 2
+   },
+   {
+    "id": "chain-007",
+    "answer": 1
+   },
+   {
+    "id": "chain-008",
+    "answer": 12
+   },
+   {
+    "id": "chain-009",
+    "answer": 3
+   },
+   {
+    "id": "chain-010",
+    "answer": 6
+   },
+   {
+    "id": "chain-011",
+    "answer": 30
+   },
+   {
+    "id": "chain-012",
+    "answer": 21
+   },
+   {
+    "id": "chain-013",
+    "answer": 17
+   },
+   {
+    "id": "chain-014",
+    "answer": 45
+   },
+   {
+    "id": "chain-015",
+    "answer": 8
+   },
+   {
+    "id": "chain-016",
+    "answer": 14
+   },
+   {
+    "id": "chain-017",
+    "answer": 11
+   },
+   {
+    "id": "chain-018",
+    "answer": 16
+   },
+   {
+    "id": "chain-019",
+    "answer": 8
+   }
+  ]
+ }
+}

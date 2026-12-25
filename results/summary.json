@@ -1,0 +1,452 @@
+{
+ "coverage": [
+  "- llama3.2:latest: partial run, rows done per family: split 63/140, chain 62/140"
+ ],
+ "configs": [
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 2,
+   "n_items": 9,
+   "accuracy": 0.5555555555555556,
+   "lo": 0.2222222222222222,
+   "hi": 0.8888888888888888,
+   "calls": 2,
+   "tokens": 562.6666666666666,
+   "acc_per_1k": 0.9873617693522908,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 4,
+   "n_items": 9,
+   "accuracy": 0.7777777777777778,
+   "lo": 0.5555555555555556,
+   "hi": 1.0,
+   "calls": 4,
+   "tokens": 836.4444444444445,
+   "acc_per_1k": 0.9298618490967057,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 8,
+   "n_items": 8,
+   "accuracy": 0.25,
+   "lo": 0.0,
+   "hi": 0.625,
+   "calls": 8,
+   "tokens": 1441.875,
+   "acc_per_1k": 0.17338534893801474,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "single",
+   "n_agents": 1,
+   "n_items": 9,
+   "accuracy": 0.8888888888888888,
+   "lo": 0.6666666666666666,
+   "hi": 1.0,
+   "calls": 1,
+   "tokens": 424.8888888888889,
+   "acc_per_1k": 2.092050209205021,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "vote",
+   "n_agents": 1,
+   "n_items": 9,
+   "accuracy": 0.5555555555555556,
+   "lo": 0.2962962962962963,
+   "hi": 0.8148148148148148,
+   "calls": 1,
+   "tokens": 399.5925925925926,
+   "acc_per_1k": 1.3903049402168877,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "vote",
+   "n_agents": 2,
+   "n_items": 9,
+   "accuracy": 0.5555555555555556,
+   "lo": 0.2962962962962963,
+   "hi": 0.8148148148148148,
+   "calls": 2,
+   "tokens": 799.1851851851852,
+   "acc_per_1k": 0.6951524701084438,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "vote",
+   "n_agents": 3,
+   "n_items": 9,
+   "accuracy": 0.6296296296296297,
+   "lo": 0.3333333333333333,
+   "hi": 0.8888888888888888,
+   "calls": 3,
+   "tokens": 1198.7777777777778,
+   "acc_per_1k": 0.525226310748602,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 2,
+   "n_items": 9,
+   "accuracy": 0.6666666666666666,
+   "lo": 0.3333333333333333,
+   "hi": 1.0,
+   "calls": 3,
+   "tokens": 602.3333333333334,
+   "acc_per_1k": 1.1068068622025455,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 4,
+   "n_items": 9,
+   "accuracy": 0.6666666666666666,
+   "lo": 0.3333333333333333,
+   "hi": 1.0,
+   "calls": 5,
+   "tokens": 854.7777777777778,
+   "acc_per_1k": 0.7799298063174314,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 8,
+   "n_items": 9,
+   "accuracy": 0.8888888888888888,
+   "lo": 0.6666666666666666,
+   "hi": 1.0,
+   "calls": 9,
+   "tokens": 1335.888888888889,
+   "acc_per_1k": 0.665391333277884,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "single",
+   "n_agents": 1,
+   "n_items": 9,
+   "accuracy": 0.4444444444444444,
+   "lo": 0.1111111111111111,
+   "hi": 0.7777777777777778,
+   "calls": 1,
+   "tokens": 342.44444444444446,
+   "acc_per_1k": 1.2978585334198571,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "vote",
+   "n_agents": 1,
+   "n_items": 9,
+   "accuracy": 0.4444444444444444,
+   "lo": 0.1111111111111111,
+   "hi": 0.7777777777777778,
+   "calls": 1,
+   "tokens": 343.9259259259259,
+   "acc_per_1k": 1.2922679302175317,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "vote",
+   "n_agents": 2,
+   "n_items": 9,
+   "accuracy": 0.4444444444444444,
+   "lo": 0.1111111111111111,
+   "hi": 0.7777777777777778,
+   "calls": 2,
+   "tokens": 687.8518518518518,
+   "acc_per_1k": 0.6461339651087659,
+   "parse_fail": 0.0
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "vote",
+   "n_agents": 3,
+   "n_items": 9,
+   "accuracy": 0.4444444444444444,
+   "lo": 0.1111111111111111,
+   "hi": 0.7777777777777778,
+   "calls": 3,
+   "tokens": 1031.7777777777778,
+   "acc_per_1k": 0.4307559767391772,
+   "parse_fail": 0.0
+  }
+ ],
+ "paired": [
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 2,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": -0.3333333333333333,
+   "lo": -0.6666666666666666,
+   "hi": -0.1111111111111111,
+   "tokens_ratio": 1.3242677824267781
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 2,
+   "against": "vote@1",
+   "n_items": 9,
+   "diff": 1.850371707708594e-17,
+   "lo": -0.3333333333333333,
+   "hi": 0.2592592592592593,
+   "tokens_ratio": 1.4081008434516635
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 4,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": -0.1111111111111111,
+   "lo": -0.3333333333333333,
+   "hi": 0.0,
+   "tokens_ratio": 1.9686192468619246
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 4,
+   "against": "vote@2",
+   "n_items": 9,
+   "diff": 0.22222222222222224,
+   "lo": 0.03703703703703704,
+   "hi": 0.40740740740740744,
+   "tokens_ratio": 1.046621558995273
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 8,
+   "against": "single agent",
+   "n_items": 8,
+   "diff": -0.625,
+   "lo": -0.875,
+   "hi": -0.25,
+   "tokens_ratio": 3.3856765482829467
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "pipeline",
+   "n_agents": 8,
+   "against": "vote@3",
+   "n_items": 8,
+   "diff": -0.3333333333333333,
+   "lo": -0.75,
+   "hi": 0.125,
+   "tokens_ratio": 1.1874613959234095
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "vote",
+   "n_agents": 2,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": -0.33333333333333337,
+   "lo": -0.5555555555555556,
+   "hi": -0.1111111111111111,
+   "tokens_ratio": 1.8809274755927474
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "chain",
+   "topology": "vote",
+   "n_agents": 3,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": -0.2592592592592593,
+   "lo": -0.5185185185185186,
+   "hi": 0.0,
+   "tokens_ratio": 2.8213912133891212
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 2,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": 0.2222222222222222,
+   "lo": -0.2222222222222222,
+   "hi": 0.5555555555555556,
+   "tokens_ratio": 1.7589227774172616
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 2,
+   "against": "vote@2",
+   "n_items": 9,
+   "diff": 0.2222222222222222,
+   "lo": -0.2222222222222222,
+   "hi": 0.5555555555555556,
+   "tokens_ratio": 0.875673056213655
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 4,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": 0.2222222222222222,
+   "lo": -0.3333333333333333,
+   "hi": 0.6666666666666666,
+   "tokens_ratio": 2.4961064243997404
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 4,
+   "against": "vote@2",
+   "n_items": 9,
+   "diff": 0.2222222222222222,
+   "lo": -0.3333333333333333,
+   "hi": 0.6666666666666666,
+   "tokens_ratio": 1.242677148395434
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 8,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": 0.4444444444444444,
+   "lo": 0.1111111111111111,
+   "hi": 0.7777777777777778,
+   "tokens_ratio": 3.901038286826736
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "leader",
+   "n_agents": 8,
+   "against": "vote@3",
+   "n_items": 9,
+   "diff": 0.4444444444444444,
+   "lo": 0.1111111111111111,
+   "hi": 0.7777777777777778,
+   "tokens_ratio": 1.294744777083782
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "vote",
+   "n_agents": 2,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "tokens_ratio": 2.008652390222799
+  },
+  {
+   "model": "llama3.2:latest",
+   "family": "split",
+   "topology": "vote",
+   "n_agents": 3,
+   "against": "single agent",
+   "n_items": 9,
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "tokens_ratio": 3.012978585334199
+  }
+ ],
+ "spread": {
+  "debate": {},
+  "review pipeline": {},
+  "handoff pipeline (chain)": {
+   "llama3.2:latest N=2": {
+    "episodes": 9,
+    "all handoffs right": 2,
+    "first wrong at agent 1": 5,
+    "first wrong at agent 2": 2
+   },
+   "llama3.2:latest N=4": {
+    "episodes": 9,
+    "all handoffs right": 4,
+    "first wrong at agent 3": 2,
+    "first wrong at agent 1": 1,
+    "first wrong at agent 2": 2
+   },
+   "llama3.2:latest N=8": {
+    "episodes": 8,
+    "first wrong at agent 3": 2,
+    "first wrong at agent 2": 1,
+    "first wrong at agent 1": 2,
+    "first wrong at agent 4": 1,
+    "all handoffs right": 2
+   }
+  },
+  "leader + workers (split)": {
+   "llama3.2:latest N=2": {
+    "episodes": 9,
+    "wrong worker subtotals": 3,
+    "worker reports": 18,
+    "correct": 6,
+    "worker wrong, leader added faithfully": 3
+   },
+   "llama3.2:latest N=4": {
+    "episodes": 9,
+    "wrong worker subtotals": 3,
+    "worker reports": 36,
+    "correct": 6,
+    "worker wrong, leader added faithfully": 3
+   },
+   "llama3.2:latest N=8": {
+    "episodes": 9,
+    "wrong worker subtotals": 2,
+    "worker reports": 72,
+    "correct": 8,
+    "worker wrong and leader wrong": 1
+   }
+  },
+  "tool use": {}
+ },
+ "load_avg_1m": [
+  3.12,
+  161.6
+ ]
+}

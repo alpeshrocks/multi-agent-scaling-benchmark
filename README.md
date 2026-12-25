@@ -1,4 +1,4 @@
-# when-more-agents-hurt
+# multi-agent-scaling-benchmark
 
 A small, budget-matched study of when splitting a task across more agents helps or hurts a
 3B local model, measured in accuracy, calls and tokens against one agent and against
